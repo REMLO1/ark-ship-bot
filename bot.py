@@ -118,7 +118,8 @@ def parse_request(text):
         req["number"] = 404
     elif numbers:
         req["number"] = numbers[0]
-    elif top:
+    elif top or ordinal:
+        req["top"] = True
         req["number"] = ordinal if ordinal else 1
     else:
         req["anywhere"] = True
