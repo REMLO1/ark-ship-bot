@@ -1,20 +1,188 @@
 {
-  "sealed": [404],
+  "sealed": [
+    404
+  ],
   "pods": {
-    "1": {"user": "malachi98432", "requested": "Put me at the top", "comment_id": null, "assigned": "2026-11-28", "note": "replied manually"},
-    "2": {"user": "prmdhead", "requested": "put me at the top as well", "comment_id": null, "assigned": "2026-11-28", "note": "replied manually"},
-    "3": {"user": "azekiel.rem.co", "requested": "put me at the top", "comment_id": null, "assigned": "2026-11-28", "note": "replied manually"},
-    "4": {"user": "sm4rt.marss_taha", "requested": "Put me at the top row third door", "comment_id": null, "assigned": "2026-11-28", "note": "replied manually"},
-    "5": {"user": "crmmhstt", "requested": "put me on the top and post me please (i asked nicely)", "comment_id": null, "assigned": "2026-11-28", "note": "replied manually"},
-    "22": {"user": "_asiannomad_", "requested": "Pod 22", "comment_id": null, "assigned": "2026-11-28", "note": "replied manually"},
-    "52": {"user": "jordan_clark52", "requested": "Pod 52", "comment_id": null, "assigned": "2026-11-28", "note": "replied manually"},
-    "65": {"user": "big.z.65", "requested": "put me at pod 65", "comment_id": null, "assigned": "2026-11-28", "note": "replied manually"},
-    "388": {"user": "i_like_ur_mum_", "requested": "Put me 2 rows directly above 404", "comment_id": null, "assigned": "2026-11-28", "note": "replied manually"},
-    "403": {"user": "j.tchillin", "requested": "I want pod 403 bro seems chill", "comment_id": null, "assigned": "2026-11-28", "note": "replied manually"},
-    "405": {"user": "spoober7835", "requested": "Let me get 405", "comment_id": null, "assigned": "2026-11-28", "note": "replied manually"},
-    "414": {"user": "_jamesjurado", "requested": "Put me next to 404 yk lol tv head stuff lol idk", "comment_id": null, "assigned": "2026-11-28", "note": "replied manually"},
-    "1337": {"user": "r3yz.ilili", "requested": "put me aywhereeeeeee", "comment_id": null, "assigned": "2026-11-28", "note": "replied manually"}
+    "1": {
+      "user": "malachi98432",
+      "requested": "Put me at the top",
+      "comment_id": null,
+      "assigned": "2026-11-28",
+      "note": "replied manually"
+    },
+    "2": {
+      "user": "prmdhead",
+      "requested": "put me at the top as well",
+      "comment_id": null,
+      "assigned": "2026-11-28",
+      "note": "replied manually"
+    },
+    "3": {
+      "user": "azekiel.rem.co",
+      "requested": "put me at the top",
+      "comment_id": null,
+      "assigned": "2026-11-28",
+      "note": "replied manually"
+    },
+    "4": {
+      "user": "sm4rt.marss_taha",
+      "requested": "Put me at the top row third door",
+      "comment_id": null,
+      "assigned": "2026-11-28",
+      "note": "replied manually"
+    },
+    "5": {
+      "user": "crmmhstt",
+      "requested": "put me on the top and post me please (i asked nicely)",
+      "comment_id": null,
+      "assigned": "2026-11-28",
+      "note": "replied manually"
+    },
+    "22": {
+      "user": "_asiannomad_",
+      "requested": "Pod 22",
+      "comment_id": null,
+      "assigned": "2026-11-28",
+      "note": "replied manually"
+    },
+    "52": {
+      "user": "jordan_clark52",
+      "requested": "Pod 52",
+      "comment_id": null,
+      "assigned": "2026-11-28",
+      "note": "replied manually"
+    },
+    "65": {
+      "user": "big.z.65",
+      "requested": "put me at pod 65",
+      "comment_id": null,
+      "assigned": "2026-11-28",
+      "note": "replied manually"
+    },
+    "388": {
+      "user": "i_like_ur_mum_",
+      "requested": "Put me 2 rows directly above 404",
+      "comment_id": null,
+      "assigned": "2026-11-28",
+      "note": "replied manually"
+    },
+    "403": {
+      "user": "j.tchillin",
+      "requested": "I want pod 403 bro seems chill",
+      "comment_id": null,
+      "assigned": "2026-11-28",
+      "note": "replied manually"
+    },
+    "405": {
+      "user": "spoober7835",
+      "requested": "Let me get 405",
+      "comment_id": null,
+      "assigned": "2026-11-28",
+      "note": "replied manually"
+    },
+    "414": {
+      "user": "_jamesjurado",
+      "requested": "Put me next to 404 yk lol tv head stuff lol idk",
+      "comment_id": null,
+      "assigned": "2026-11-28",
+      "note": "replied manually"
+    },
+    "1337": {
+      "user": "r3yz.ilili",
+      "requested": "put me aywhereeeeeee",
+      "comment_id": null,
+      "assigned": "2026-11-28",
+      "note": "replied manually"
+    },
+    "402": {
+      "user": "raghbir.sohal",
+      "requested": "402",
+      "comment_id": "18125925457937326",
+      "assigned": "2026-11-29",
+      "note": "exact"
+    },
+    "57": {
+      "user": "logan_cp57",
+      "requested": "I want pod 57",
+      "comment_id": "18122068987771327",
+      "assigned": "2026-11-29",
+      "note": "exact"
+    },
+    "1308": {
+      "user": "yourshawarmaguy",
+      "requested": "1308",
+      "comment_id": "17885997060626495",
+      "assigned": "2026-11-29",
+      "note": "exact"
+    },
+    "21422": {
+      "user": "reetown69",
+      "requested": "Put me literally anywhere",
+      "comment_id": "17937941103410011",
+      "assigned": "2026-11-29",
+      "note": "any"
+    },
+    "6": {
+      "user": "christianwhalan",
+      "requested": "POD 1 👏",
+      "comment_id": "18123794527947857",
+      "assigned": "2026-11-29",
+      "note": "moved"
+    },
+    "67677": {
+      "user": "noah0rtiz_a",
+      "requested": "Put me in pod 67,677",
+      "comment_id": "18093855764265092",
+      "assigned": "2026-11-29",
+      "note": "exact"
+    }
   },
-  "handled": [],
-  "last_template": {}
+  "handled": [
+    "18434905876147131",
+    "17946408837098909",
+    "18513813481103567",
+    "18097311617179639",
+    "17917401987285161",
+    "18188907289418390",
+    "18193395304405931",
+    "18123780832952859",
+    "18143974408623074",
+    "17915314245481954",
+    "18079876856477506",
+    "17881312221634490",
+    "17948174403369275",
+    "18125925457937326",
+    "18122068987771327",
+    "17885997060626495",
+    "17937941103410011",
+    "18123794527947857",
+    "18093855764265092"
+  ],
+  "last_template": {
+    "exact": 25,
+    "any": 15,
+    "moved": 7
+  },
+  "liked": [
+    "17881312221634490",
+    "17885997060626495",
+    "17915314245481954",
+    "17917401987285161",
+    "17937941103410011",
+    "17946408837098909",
+    "17948174403369275",
+    "18079876856477506",
+    "18093855764265092",
+    "18097311617179639",
+    "18122068987771327",
+    "18123780832952859",
+    "18123794527947857",
+    "18125925457937326",
+    "18143974408623074",
+    "18188907289418390",
+    "18193395304405931",
+    "18434905876147131",
+    "18513813481103567"
+  ],
+  "like_failed": []
 }
