@@ -1,36 +1,41 @@
 name: ark-ship-bot
-
 on:
   schedule:
     - cron: "*/15 * * * *"
   workflow_dispatch:
-
 permissions:
   contents: write
-
+  actions: write
 concurrency:
   group: ark-ship-bot
   cancel-in-progress: false
-
 jobs:
   run:
     runs-on: ubuntu-latest
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Run bot
+      - name: Run bot every 15 minutes for about an hour
         env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           MEDIA_ID: ${{ vars.MEDIA_ID }}
           IG_USERNAME: the_ark_ship
           IG_API_BASE: https://graph.facebook.com/v21.0
           IG_USER_ID: "17841469783505415"
-        run: python bot.py ${{ vars.BOT_LIVE == 'true' && '--live' || '' }}
-      - name: Save pod list
+          FLAG: ${{ vars.BOT_LIVE == 'true' && '--live' || '' }}
         run: |
           git config user.name "ark-ship-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add pods.json pods.csv || true
-          git diff --cached --quiet || (git commit -m "Update pod list" && git push)
+          for i in 1 2 3 4; do
+            python bot.py $FLAG || true
+            git add pods.json pods.csv || true
+            git diff --cached --quiet || (git commit -m "Update pod list" && git pull --rebase -q && git push -q) || true
+            if [ "$i" -lt 4 ]; then sleep 780; fi
+          done
+      - name: Start the next hour
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run bot.yml --repo "${{ github.repository }}" --ref main
