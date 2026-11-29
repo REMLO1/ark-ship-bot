@@ -1,0 +1,20 @@
+{
+  "sealed": [404],
+  "pods": {
+    "1": {"user": "malachi98432", "requested": "Put me at the top", "comment_id": null, "assigned": "2026-11-28", "note": "replied manually"},
+    "2": {"user": "prmdhead", "requested": "put me at the top as well", "comment_id": null, "assigned": "2026-11-28", "note": "replied manually"},
+    "3": {"user": "azekiel.rem.co", "requested": "put me at the top", "comment_id": null, "assigned": "2026-11-28", "note": "replied manually"},
+    "4": {"user": "sm4rt.marss_taha", "requested": "Put me at the top row third door", "comment_id": null, "assigned": "2026-11-28", "note": "replied manually"},
+    "5": {"user": "crmmhstt", "requested": "put me on the top and post me please (i asked nicely)", "comment_id": null, "assigned": "2026-11-28", "note": "replied manually"},
+    "22": {"user": "_asiannomad_", "requested": "Pod 22", "comment_id": null, "assigned": "2026-11-28", "note": "replied manually"},
+    "52": {"user": "jordan_clark52", "requested": "Pod 52", "comment_id": null, "assigned": "2026-11-28", "note": "replied manually"},
+    "65": {"user": "big.z.65", "requested": "put me at pod 65", "comment_id": null, "assigned": "2026-11-28", "note": "replied manually"},
+    "388": {"user": "i_like_ur_mum_", "requested": "Put me 2 rows directly above 404", "comment_id": null, "assigned": "2026-11-28", "note": "replied manually"},
+    "403": {"user": "j.tchillin", "requested": "I want pod 403 bro seems chill", "comment_id": null, "assigned": "2026-11-28", "note": "replied manually"},
+    "405": {"user": "spoober7835", "requested": "Let me get 405", "comment_id": null, "assigned": "2026-11-28", "note": "replied manually"},
+    "414": {"user": "_jamesjurado", "requested": "Put me next to 404 yk lol tv head stuff lol idk", "comment_id": null, "assigned": "2026-11-28", "note": "replied manually"},
+    "1337": {"user": "r3yz.ilili", "requested": "put me aywhereeeeeee", "comment_id": null, "assigned": "2026-11-28", "note": "replied manually"}
+  },
+  "handled": [],
+  "last_template": {}
+}
